@@ -24,7 +24,7 @@ Tisseo tisseo = new Tisseo(API_KEY);
 
 //stop_area Example
 try {
-    StopAreaResponce test = tisseo.stopAreas()
+    StopAreaResponce test = tisseo.stopArea()
         .setLineId("11821949021892003")
         .setDisplayCoordXY(true)
         .execute();
